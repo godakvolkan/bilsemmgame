@@ -1,0 +1,7 @@
+{
+  "name": "BİLSEM Kids AI Academy",
+  "description": "An interactive, AI-powered educational game platform for children aged 5-6, featuring coloring, patterns, storytelling, and logic puzzles.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
